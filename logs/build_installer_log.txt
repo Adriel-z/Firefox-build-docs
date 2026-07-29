@@ -1,0 +1,8 @@
+ 0:00.96 W Warnings in third-party code are being suppressed from the terminal output. Use --show-all-warnings or --verbose to see them.
+ 0:00.96 W All warnings will still be dumped to C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox\.mozbuild\logs\build\warnings_*.json at the end of the build.
+Streaming resource usage profile to: C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox\.mozbuild\logs\build\profile_log_20260730_002210.json
+ 0:01.97 Clobber not needed.
+ 0:02.27 W Build argument 'browser/installer/windows/' is a subdirectory and was ignored.
+ 0:02.27 W 0 compiler warnings present.
+ 0:02.43 To view a profile of the build, run |mach resource-usage|.
+ 0:02.43 Your build was successful!

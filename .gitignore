@@ -1,0 +1,10 @@
+# 大文件：不推送至仓库，仅通过 Releases 发布
+*.zip
+*.exe
+
+# 但保留 examples 目录结构
+examples/*
+!examples/.gitkeep
+
+# 日志文件在版本控制中保留（纯文本，已做隐私打码）
+# 但排除 bin 目录（已删除）

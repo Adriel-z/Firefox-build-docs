@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "c:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\mach", line 191, in <module>
+    main(sys.argv[1:])
+  File "c:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\mach", line 147, in main
+    mach = check_and_get_mach(os.path.dirname(os.path.realpath(__file__)), args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\mach", line 39, in check_and_get_mach
+    return load_mach(dir_path, mach_path, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\mach", line 25, in load_mach
+    return mach_initialize.initialize(dir_path, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\build/mach_initialize.py", line 151, in initialize
+    check_for_spaces(topsrcdir)
+  File "C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\build/mach_initialize.py", line 120, in check_for_spaces
+    raise Exception(
+Exception: Your installation of MozillaBuild appears to be installed on a path that contains a space ('C:\mozilla-build ') which is not supported. Please reinstall MozillaBuild on a path without a space and restart your shellfrom the new installation.

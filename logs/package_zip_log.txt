@@ -1,0 +1,28 @@
+ 0:01.18 Parallelism determined by memory: using 8 jobs for 8 cores based on 15.9 GiB RAM and estimated job size of 1.0 GiB
+ 0:01.18 C:/mozilla-build/bin/mozmake.exe -C . -j8 -s -w package
+ 0:01.78 mozmake: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox'
+ 0:01.81 mozmake[1]: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:01.97 mozmake[2]: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:02.00 mozmake[3]: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:02.03 BUILDSTATUS@browser/installer START_file_generate multilocale.txt
+ 0:02.03 BUILDSTATUS@browser/installer START_locale_manifest --output locale-manifest.in --base-path @RESPATH@ --locales  en-US --locale-entries @RESPATH@/browser/chrome/ @RESPATH@/chrome/
+ 0:02.04 BUILDSTATUS@browser/installer START_make_sourcestamp_file --output ../../dist//firefox-154.0.en-US.win64.txt --buildid-header ../../buildid.h
+ 0:02.23 BUILDSTATUS@browser/installer END_locale_manifest --output locale-manifest.in --base-path @RESPATH@ --locales  en-US --locale-entries @RESPATH@/browser/chrome/ @RESPATH@/chrome/
+ 0:02.57 BUILDSTATUS@browser/installer END_make_sourcestamp_file --output ../../dist//firefox-154.0.en-US.win64.txt --buildid-header ../../buildid.h
+ 0:02.58 BUILDSTATUS@browser/installer END_file_generate multilocale.txt
+ 0:07.76 Generating XPT artifacts archive (firefox-154.0.en-US.win64.xpt_artifacts.zip)
+ 0:07.79 BUILDSTATUS@browser/installer START_zip firefox-154.0.en-US.win64.xpt_artifacts.zip
+ 0:08.26 BUILDSTATUS@browser/installer END_zip firefox-154.0.en-US.win64.xpt_artifacts.zip
+ 0:08.29 Compressing...
+ 0:08.32 BUILDSTATUS@browser/installer START_package ZIP
+ 0:10.55 BUILDSTATUS@browser/installer END_package ZIP
+ 0:10.60 mozmake[3]: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:10.62 mozmake[3]: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:10.62 mozmake[3]: *** windows: No such file or directory.  Stop.
+ 0:10.62 mozmake[3]: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:10.62 mozmake[2]: *** [C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/toolkit/mozapps/installer/packager.mk:139: make-package] Error 2
+ 0:10.62 mozmake[2]: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:10.63 mozmake[1]: *** [C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/config/rules.mk:357: default] Error 2
+ 0:10.63 mozmake[1]: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:10.63 mozmake: *** [C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/browser/build.mk:6: package] Error 2
+ 0:10.63 mozmake: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox'

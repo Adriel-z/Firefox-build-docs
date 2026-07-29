@@ -1,0 +1,30 @@
+Error running mach:
+
+    mach repackage installer -o C:\Users\[USER]\CodeBuddy\20260724142515\build-docs\Firefox-154.0b3-win64-Setup.exe --package C:\Users\[USER]\CodeBuddy\20260724142515\build-docs\Firefox-154.0b3-win64.zip --package-name firefox --tag C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\browser\installer\windows\app.tag --setupexe C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\obj-firefox\browser\installer\windows\instgen\setup.exe --sfx-stub C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\other-licenses\7zstub\firefox\7zSD.Win32.sfx
+
+The error occurred in code that was called by the mach command. This is either
+a bug in the called code itself or in the way that mach is calling it.
+You can invoke ``./mach busted`` to check if this issue is already on file. If it
+isn't, please use ``./mach busted file repackage`` to report it. If ``./mach busted`` is
+misbehaving, you can also inspect the dependencies of bug 1543241.
+
+If filing a bug, please include the full output of mach, including this error
+message.
+
+The details of the failure are as follows:
+
+Traceback (most recent call last):
+  File "C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\python\mach\mach\main.py", line 416, in _run
+    return Registrar._run_command_handler(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\python\mach\mach\registrar.py", line 124, in _run_command_handler
+    result = fn(instance, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\python\mozbuild\mozbuild\mach_commands.py", line 3164, in repackage_installer
+    repackage_installer(
+  File "c:\users\[USER]\codebuddy\20260724142515\firefox-source\python\mozbuild\mozbuild\repackaging\installer.py", line 51, in repackage_installer
+    archive_exe(package_name, tag, sfx_package, output, use_upx)
+  File "c:\users\[USER]\codebuddy\20260724142515\firefox-source\python\mozbuild\mozbuild\action\exe_7z_archive.py", line 44, in archive_exe
+    sevenz = buildconfig.config.substs["7Z"]
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: '7Z'

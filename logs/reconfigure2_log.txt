@@ -1,0 +1,231 @@
+ 0:01.43 Using Python 3.12.10 from C:\Users\[USER]\.mozbuild\srcdirs\firefox-source-e2fd64673c6b\_virtualenvs\build\Scripts\python.exe
+ 0:01.80 Adding configure options from C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\mozconfig
+ 0:01.80   --enable-application=browser
+ 0:01.80   --enable-optimize
+ 0:01.80   --enable-release
+ 0:01.80   --disable-debug
+ 0:01.80   --with-toolchain-prefix=clang-cl
+ 0:01.80   --disable-crashreporter
+ 0:01.80   --disable-updater
+ 0:01.80   --disable-parental-controls
+ 0:01.80   --disable-webrtc
+ 0:01.80   --without-wasm-sandboxed-libraries
+ 0:01.80   --disable-tests
+ 0:01.80   CFLAGS=-Wno-incompatible-pointer-types
+ 0:01.80   CXXFLAGS=-Wno-incompatible-pointer-types
+ 0:01.80 checking for vcs source checkout... git
+ 0:01.85 checking for a shell... C:/mozilla-build/msys2/usr/bin/sh.exe
+ 0:01.85 checking for host system type... x86_64-pc-windows-msvc
+ 0:01.85 checking for target system type... x86_64-pc-windows-msvc
+ 0:02.24 checking whether cross compiling... no
+ 0:02.37 checking if configuration file confvars.sh exists... C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/browser/confvars.sh
+ 0:02.37 checking if configuration file configure.sh exists... C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/browser/branding/unofficial/configure.sh
+ 0:02.41 checking for Python 3... C:/Users/[USER]/.mozbuild/srcdirs/firefox-source-e2fd64673c6b/_virtualenvs/build/Scripts/python.exe (3.12.10)
+ 0:02.42 checking for git... C:/PROGRA~1/Git/cmd/git.exe
+ 0:02.47 checking for Git version... 2.55.0.windows.3
+ 0:02.47 checking for MozillaBuild directory... C:\mozilla-build
+ 0:02.47 checking for MozillaBuild version... 4.2.1
+ 0:02.53 checking for ccache... not found
+ 0:02.53 checking for the target C compiler... C:/PROGRA~1/LLVM/bin/clang-cl.exe
+ 0:02.57 checking whether the target C compiler can be used... yes
+ 0:02.57 checking the target C compiler version... 22.1.8
+ 0:02.57 checking the target C compiler works... yes
+ 0:02.57 checking for the target C++ compiler... C:/PROGRA~1/LLVM/bin/clang-cl.exe
+ 0:02.57 checking whether the target C++ compiler can be used... yes
+ 0:02.57 checking the target C++ compiler version... 22.1.8
+ 0:02.57 checking the target C++ compiler works... yes
+ 0:02.57 checking for the host C compiler... C:/PROGRA~1/LLVM/bin/clang-cl.exe
+ 0:02.57 checking whether the host C compiler can be used... yes
+ 0:02.57 checking the host C compiler version... 22.1.8
+ 0:02.57 checking the host C compiler works... yes
+ 0:02.57 checking for the host C++ compiler... C:/PROGRA~1/LLVM/bin/clang-cl.exe
+ 0:02.57 checking whether the host C++ compiler can be used... yes
+ 0:02.57 checking the host C++ compiler version... 22.1.8
+ 0:02.57 checking the host C++ compiler works... yes
+ 0:02.58 checking for 64-bit OS... yes
+ 0:02.63 checking for Windows SDK... 0x0a00 in C:/PROGRA~2/WI3CF2~1/10/
+ 0:02.63 checking for Universal CRT SDK... 10.0.26100.0 in C:/PROGRA~2/WI3CF2~1/10/
+ 0:02.69 checking for linker... C:/PROGRA~1/LLVM/bin/lld-link.exe
+ 0:02.70 checking for host_linker... C:/PROGRA~1/LLVM/bin/lld-link.exe
+ 0:02.70 checking for the assembler... C:/PROGRA~2/MICROS~4/2022/BUILDT~1/VC/Tools/MSVC/1444~1.352/bin/Hostx64/x64/ml64.exe
+ 0:02.75 checking for llvm-objdump... C:/PROGRA~1/LLVM/bin/LLVM-O~2.EXE
+ 0:02.75 checking for rc... C:/PROGRA~1/LLVM/bin/llvm-rc.exe
+ 0:02.75 checking for ar... C:/PROGRA~1/LLVM/bin/llvm-lib.exe
+ 0:02.87 checking whether ar supports response files... yes
+ 0:02.87 checking for host_ar... C:/PROGRA~1/LLVM/bin/llvm-lib.exe
+ 0:02.87 checking for -mavxvnni support... yes
+ 0:02.87 checking for -mavx512bw support... yes
+ 0:02.87 checking for -mavx512vnni support... yes
+ 0:02.97 checking for malloc.h... yes
+ 0:02.97 checking for stdint.h... yes
+ 0:02.97 checking for inttypes.h... yes
+ 0:02.97 checking for alloca.h... no
+ 0:02.97 checking for sys/byteorder.h... no
+ 0:02.97 checking for getopt.h... no
+ 0:02.97 checking for unistd.h... no
+ 0:02.97 checking for nl_types.h... no
+ 0:02.97 checking for cpuid.h... yes
+ 0:02.97 checking for fts.h... no
+ 0:02.97 checking for sys/statvfs.h... no
+ 0:02.97 checking for sys/statfs.h... no
+ 0:02.97 checking for sys/vfs.h... no
+ 0:02.97 checking for sys/mount.h... no
+ 0:02.98 checking for sys/quota.h... no
+ 0:02.98 checking for sys/queue.h... no
+ 0:02.98 checking for sys/types.h... yes
+ 0:02.98 checking for netinet/in.h... no
+ 0:02.98 checking for byteswap.h... no
+ 0:02.98 checking for memfd_create in sys/mman.h... no
+ 0:02.98 checking whether the C compiler supports -Wbitfield-enum-conversion... yes
+ 0:02.98 checking whether the C++ compiler supports -Wbitfield-enum-conversion... yes
+ 0:02.98 checking whether the C compiler supports -Wformat-type-confusion... yes
+ 0:02.98 checking whether the C++ compiler supports -Wformat-type-confusion... yes
+ 0:02.98 checking whether the C compiler supports -Wshadow-field-in-constructor-modified... yes
+ 0:02.98 checking whether the C++ compiler supports -Wshadow-field-in-constructor-modified... yes
+ 0:02.98 checking whether the C compiler supports -Wtautological-constant-in-range-compare... yes
+ 0:02.98 checking whether the C++ compiler supports -Wtautological-constant-in-range-compare... yes
+ 0:02.98 checking whether the C compiler supports -Wno-error=tautological-type-limit-compare... yes
+ 0:02.98 checking whether the C++ compiler supports -Wno-error=tautological-type-limit-compare... yes
+ 0:02.98 checking whether the C compiler supports -Wunreachable-code-return... yes
+ 0:02.98 checking whether the C++ compiler supports -Wunreachable-code-return... yes
+ 0:02.98 checking whether the C compiler supports -Wunused-but-set-parameter... yes
+ 0:02.98 checking whether the C++ compiler supports -Wunused-but-set-parameter... yes
+ 0:02.98 checking whether the C compiler supports -Wclass-varargs... yes
+ 0:02.98 checking whether the C++ compiler supports -Wclass-varargs... yes
+ 0:02.98 checking whether the C++ compiler supports -Wempty-init-stmt... yes
+ 0:02.98 checking whether the C compiler supports -Wfloat-overflow-conversion... yes
+ 0:02.98 checking whether the C++ compiler supports -Wfloat-overflow-conversion... yes
+ 0:02.99 checking whether the C compiler supports -Wfloat-zero-conversion... yes
+ 0:02.99 checking whether the C++ compiler supports -Wfloat-zero-conversion... yes
+ 0:02.99 checking whether the C compiler supports -Wloop-analysis... yes
+ 0:02.99 checking whether the C++ compiler supports -Wloop-analysis... yes
+ 0:02.99 checking whether the C compiler supports -Wno-range-loop-analysis... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-range-loop-analysis... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-deprecated-anon-enum-enum-conversion... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-deprecated-enum-enum-conversion... yes
+ 0:02.99 checking whether the C++ compiler supports -Wdeprecated-literal-operator... yes
+ 0:02.99 checking whether the C compiler supports -Winvalid-utf8... yes
+ 0:02.99 checking whether the C++ compiler supports -Winvalid-utf8... yes
+ 0:02.99 checking whether the C++ compiler supports -Wcomma... yes
+ 0:02.99 checking whether the C++ compiler supports -Wimplicit-fallthrough... yes
+ 0:02.99 checking whether the C compiler supports -Wstring-conversion... yes
+ 0:02.99 checking whether the C++ compiler supports -Wstring-conversion... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-inline-new-delete... yes
+ 0:02.99 checking whether the C compiler supports -Wno-error=deprecated-declarations... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-error=deprecated-declarations... yes
+ 0:02.99 checking whether the C compiler supports -Wno-error=array-bounds... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-error=array-bounds... yes
+ 0:02.99 checking whether the C compiler supports -Wno-error=free-nonheap-object... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-error=free-nonheap-object... yes
+ 0:02.99 checking whether the C compiler supports -Wno-error=atomic-alignment... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-error=atomic-alignment... yes
+ 0:02.99 checking whether the C compiler supports -Wno-error=deprecated-builtins... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-error=deprecated-builtins... yes
+ 0:02.99 checking whether the C compiler supports -Wno-unknown-pragmas... yes
+ 0:02.99 checking whether the C++ compiler supports -Wno-unknown-pragmas... yes
+ 0:03.00 checking whether the C compiler supports -Wno-ignored-pragmas... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-ignored-pragmas... yes
+ 0:03.00 checking whether the C compiler supports -Wno-deprecated-declarations... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-deprecated-declarations... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-microsoft-enum-value... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-microsoft-include... yes
+ 0:03.00 checking whether the C compiler supports -Wno-invalid-noreturn... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-invalid-noreturn... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-inconsistent-missing-override... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-implicit-exception-spec-mismatch... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-microsoft-exception-spec... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-unused-local-typedef... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-ignored-attributes... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-used-but-marked-unused... yes
+ 0:03.00 checking whether the C compiler supports -Werror=implicit-function-declaration... yes
+ 0:03.00 checking whether the C compiler supports -Wno-psabi... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-psabi... yes
+ 0:03.00 checking whether the C compiler supports -Wthread-safety... yes
+ 0:03.00 checking whether the C++ compiler supports -Wthread-safety... yes
+ 0:03.00 checking whether the C compiler supports -Wno-error=builtin-macro-redefined... yes
+ 0:03.00 checking whether the C++ compiler supports -Wno-error=builtin-macro-redefined... yes
+ 0:03.01 checking whether the C++ compiler supports -Wno-vla-cxx-extension... yes
+ 0:03.01 checking whether the C compiler supports -Wno-unknown-warning-option... yes
+ 0:03.01 checking whether the C++ compiler supports -Wno-unknown-warning-option... yes
+ 0:03.01 checking whether the C compiler supports -Wno-character-conversion... yes
+ 0:03.01 checking whether the C++ compiler supports -Wno-character-conversion... yes
+ 0:03.01 checking whether the C++ compiler supports -fno-sized-deallocation... no
+ 0:03.01 checking whether the C++ compiler supports -fno-aligned-new... no
+ 0:03.01 checking whether the C compiler supports -ffile-reproducible... yes
+ 0:03.01 checking whether the C++ compiler supports -ffile-reproducible... yes
+ 0:03.01 checking whether the C compiler supports -fdiagnostics-absolute-paths... yes
+ 0:03.01 checking whether the C++ compiler supports -fdiagnostics-absolute-paths... yes
+ 0:03.20 checking what kind of list files are supported by the linker... list
+ 0:03.21 checking for llvm_profdata... C:/PROGRA~1/LLVM/bin/LLVM-P~2.EXE
+ 0:03.31 checking for rustc... C:/Users/[USER]/.cargo/bin/rustc.exe
+ 0:03.31 checking for cargo... C:/Users/[USER]/.cargo/bin/cargo.exe
+ 0:03.43 Actually using 'C:\Users\[USER]\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin\rustc.exe'
+ 0:03.53 Actually using 'C:\Users\[USER]\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin\cargo.exe'
+ 0:03.57 checking rustc version... 1.97.1
+ 0:03.60 checking cargo version... 1.97.1
+ 0:03.81 checking for rust host triplet... x86_64-pc-windows-msvc
+ 0:03.93 checking for rust target triplet... x86_64-pc-windows-msvc
+ 0:03.93 checking for rustdoc... C:/Users/[USER]/.cargo/bin/rustdoc.exe
+ 0:03.99 checking for cbindgen... C:/Users/[USER]/.cargo/bin/cbindgen.exe
+ 0:03.99 checking for rustfmt... C:/Users/[USER]/.cargo/bin/rustfmt.exe
+ 0:04.02 checking for clang for bindgen... C:/PROGRA~1/LLVM/bin/clang.exe
+ 0:04.05 checking for libclang for bindgen... C:/Program Files/LLVM/bin/libclang.dll
+ 0:04.06 checking that libclang is new enough... yes
+ 0:04.06 checking bindgen cflags... ['-x', 'c++', '-fno-sized-deallocation', '-fno-aligned-new', '-DTRACING=1', '-DIMPL_LIBXUL', '-DMOZILLA_INTERNAL_API', '-DRUST_BINDGEN', '-DWIN32=1', '-D_CRT_USE_BUILTIN_OFFSETOF', '-DHAVE_VISIBILITY_HIDDEN_ATTRIBUTE=1', '-std=gnu++20']
+ 0:04.06 checking for tm_zone and tm_gmtoff in struct tm... no
+ 0:04.06 checking for _getc_nolock... yes
+ 0:04.06 checking for localeconv... yes
+ 0:04.10 checking for nodejs... C:\Program Files\nodejs\node.EXE (24.18.0)
+ 0:04.12 checking for tar... C:/mozilla-build/msys2/usr/bin/tar.exe
+ 0:04.12 checking for unzip... C:/mozilla-build/bin/unzip.exe
+ 0:04.12 checking for the Mozilla API key... no
+ 0:04.12 checking for the Google Safebrowsing API key... no
+ 0:04.12 checking for the Bing API key... no
+ 0:04.12 checking for the Adjust SDK key... no
+ 0:04.12 checking for the Leanplum SDK key... no
+ 0:04.12 checking for the Pocket API key... no
+ 0:04.13 checking for midl... C:/PROGRA~2/WI3CF2~1/10/bin/10.0.26100.0/x64/midl.exe
+ 0:04.14 checking for llvm-dlltool... C:/PROGRA~1/LLVM/bin/LLVM-D~1.EXE
+ 0:04.15 checking for fxc... C:/PROGRA~2/WI3CF2~1/10/bin/10.0.26100.0/x64/fxc.exe
+ 0:04.15 checking for nasm... C:/mozilla-build/bin/nasm.exe
+ 0:04.18 checking nasm version... 2.16.03
+ 0:04.18 checking for dxcompiler.dll...
+ 0:04.18 WARNING: Missing dxcompiler.dll dependency. WebGPU will be disabled
+ 0:04.18  ... not found
+ 0:04.18 checking for the Windows App SDK... c:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\winappsdk_stub
+ 0:04.19 checking for dump_syms... not found
+ 0:04.20 checking for pdbstr... C:/PROGRA~2/WI3CF2~1/10/Debuggers/x64/srcsrv/pdbstr.exe
+ 0:04.22 checking for winchecksec... not found
+ 0:04.22 checking for sin_len in struct sockaddr_in... no
+ 0:04.22 checking for sin_len6 in struct sockaddr_in6... no
+ 0:04.22 checking for sa_len in struct sockaddr... no
+ 0:04.22 checking for pthread_cond_timedwait_monotonic_np... no
+ 0:04.28 checking for the windows rust crate source... c:\Users\[USER]\CodeBuddy\20260724142515\windows-rs\windows-0.62.2
+ 0:04.28 checking ONNX install path... no
+ 0:04.28 checking for valid C compiler optimization flags... yes
+ 0:04.28 checking for gmake... C:/mozilla-build/bin/mozmake.exe
+ 0:04.30 checking for gmake version... 4.4.1
+ 0:04.34 checking for watchman... C:/mozilla-build/bin/watchman.exe
+ 0:04.34 checking for watchman version... 20250223.093309.0
+ 0:04.34 checking for xargs... C:/mozilla-build/msys2/usr/bin/xargs.exe
+ 0:04.34 checking for makensisu... C:/PROGRA~2/NSIS/Bin/makensis.exe
+ 0:04.37 checking for NSIS version... 3.12
+ 0:04.38 checking for 32-bit NSIS... yes
+ 0:04.38 checking for 7z... not found
+ 0:04.39 checking for upx... C:/mozilla-build/bin/upx.exe
+ 0:04.58 Creating config.status
+ 0:05.11 Reticulating splines...
+ 0:24.11 Finished reading 1888 moz.build files in 4.80s
+ 0:24.11 Read 57 gyp files in parallel contributing 0.00s to total wall time
+ 0:24.11 Processed into 12220 build config descriptors in 3.25s
+ 0:24.11 RecursiveMake backend executed in 5.36s
+ 0:24.11   3773 total backend files; 0 created; 10 updated; 3763 unchanged; 0 deleted; 17 -> 1441 Makefile
+ 0:24.11 FasterMake backend executed in 0.50s
+ 0:24.11   76 total backend files; 0 created; 2 updated; 74 unchanged; 0 deleted
+ 0:24.11 VisualStudio backend executed in 1.98s
+ 0:24.11 Generated Visual Studio solution at C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox\msvc\mozilla.sln
+ 0:24.11 Clangd backend executed in 2.53s
+ 0:24.11   842 total backend files; 0 created; 2 updated; 840 unchanged; 0 deleted
+ 0:24.11 Total wall time: 19.01s; CPU time: 18.50s; Efficiency: 97%; Untracked: 0.59s
+ 0:25.24 Configure complete!
+ 0:25.24 Be sure to run |mach build| to pick up any changes

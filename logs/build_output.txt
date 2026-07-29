@@ -1,0 +1,568 @@
+ 0:01.05 W Warnings in third-party code are being suppressed from the terminal output. Use --show-all-warnings or --verbose to see them.
+ 0:01.05 W All warnings will still be dumped to C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox\.mozbuild\logs\build\warnings_*.json at the end of the build.
+Streaming resource usage profile to: C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox\.mozbuild\logs\build\profile_log_20260729_233241.json
+ 0:02.15 Clobber not needed.
+ 0:02.47 W Adding make options from C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\mozconfig
+    MOZ_OBJDIR=C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox
+    OBJDIR=C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox
+    FOUND_MOZCONFIG=C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/mozconfig
+    export FOUND_MOZCONFIG
+ 0:02.47 Parallelism determined by memory: using 8 jobs for 8 cores based on 15.9 GiB RAM and estimated job size of 1.0 GiB
+ 0:02.47 C:/mozilla-build/bin/mozmake.exe -f client.mk -j8 -s
+ 0:06.64 ./buildid.h.stub
+ 0:06.64 ./source-repo.h.stub
+ 0:07.91 config/makefiles/xpidl/necko.xpt
+ 0:07.95 ./application.ini.stub
+ 0:08.71 ./application.ini.h.stub
+ 0:11.38 necko_deps_built = C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/mozIThirdPartyUtil.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAndroidContentInputStream.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIArrayBufferInputStream.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAsyncStreamCopier.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAsyncStreamCopier2.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAsyncVerifyRedirectCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthInformation.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthModule.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPrompt.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPrompt2.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPromptAdapterFactory.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPromptCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPromptProvider.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIBackgroundFileSaver.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIBaseChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIBufferedStreams.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIByteRangeRequest.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICacheInfoChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICachingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICancelable.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICaptivePortalService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIChannelEventSink.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIChildChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIClassOfService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIClassifiedChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIContentSniffer.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDHCPClient.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDashboard.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDashboardEventNotifier.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDownloader.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIEncodedChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIExternalProtocolHandler.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIFileStreams.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIFileURL.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIForcePendingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIFormPOSTActionChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIHttpAuthenticatorCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIIOService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIIncrementalDownload.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIIncrementalStreamLoader.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIInputStreamChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIInputStreamPump.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIInterceptionInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadContextInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadGroup.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadGroupChild.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIMIMEInputStream.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIMockNetworkLayerController.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIMultiPartChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINestedURI.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetAddr.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetUtil.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkConnectivityService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkInfoService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkInterceptController.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkLinkService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINullChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIParentChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIParentRedirectingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPermission.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPermissionManager.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPrivateBrowsingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProgressEventSink.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPrompt.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolHandler.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyFilter.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyService2.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProxiedChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProxiedProtocolHandler.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProxyInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRandomGenerator.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRedirectChannelRegistrar.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRedirectHistoryEntry.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRedirectResultListener.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequest.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequestContext.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequestObserver.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequestObserverProxy.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIResumableChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISSLTokensCache.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISecCheckWrapChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISecureBrowserUI.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISensitiveInfoHiddenURI.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISerializationHelper.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/
+ 0:11.50 config/makefiles/xpidl/xptdata.stub
+ 0:14.30 browser/app
+ 0:27.51 toolkit/library/buildid.cpp.stub
+ 0:28.42 xpcom/components
+ 0:28.58 xpcom/reflect/xptinfo
+ 0:29.66 third_party/angle/angle_common_gn/angle_common_gn.lib
+ 0:29.78 third_party/angle/angle_common_shader_state_gn/angle_common_shader_state_gn.lib
+ 0:29.90 security/manager/ssl
+ 0:30.27 toolkit/components/glean
+ 0:30.38 browser/app/nmhproxy/module.res
+ 0:30.38 toolkit/library
+ 0:30.51 toolkit/components/telemetry
+ 0:30.61 toolkit/library/buildid.cpp.stub
+ 0:30.65 xpcom/build
+ 1:43.95 media/ffvpx/libavutil
+ 2:08.89 W 3 warnings generated.
+ 2:10.87 memory/replace/logalloc/replay/logalloc-replay.exe.res
+ 2:14.35 memory/replace/logalloc/replay/logalloc-replay.exe
+ 2:20.76 W 2 warnings generated.
+ 2:36.73 security/nss/lib/freebl
+ 2:39.11 third_party/angle/angle_gpu_info_util_gn/angle_gpu_info_util_gn.lib
+ 2:39.69 third_party/angle/angle_image_util_gn/angle_image_util_gn.lib
+ 2:41.03 third_party/angle/third_party/zlib/google/compression_utils_portable_gn/compression_utils_portable_gn.lib
+ 2:43.18 toolkit/mozapps/defaultagent/proxy/default-browser-agent.exe.res
+ 2:43.61 toolkit/mozapps/notificationserver/notificationserver.dll.res
+ 2:44.34 mozglue/build/mozglue.dll.res
+ 2:44.86 toolkit/mozapps/defaultagent/proxy/default-browser-agent.exe
+ 2:45.08 toolkit/mozapps/notificationserver/notificationserver.dll
+ 2:45.77 mozglue/build/mozglue.dll
+ 2:47.34 browser/app/desktop-launcher/desktop-launcher.exe.res
+ 2:48.61 browser/app/installation_dir_layout/single/InstallationDirLayout.dll.res
+ 2:49.01 browser/app/desktop-launcher/desktop-launcher.exe
+ 2:49.82 browser/app/installation_dir_layout/versioned/InstallationDirLayout.dll.res
+ 2:50.04 browser/app/installation_dir_layout/single/InstallationDirLayout.dll
+ 2:50.22    Compiling litemap v0.8.0
+ 2:51.52    Compiling writeable v0.6.2
+ 2:51.66 browser/app/installation_dir_layout/versioned/InstallationDirLayout.dll
+ 2:51.94    Compiling zerotrie v0.2.2
+ 2:52.27 W 1 warning generated.
+ 2:53.00    Compiling potential_utf v0.1.4
+ 2:55.10    Compiling icu_locale_core v2.1.1
+ 2:55.29    Compiling smallvec v1.15.2
+ 2:55.58    Compiling hashbrown v0.17.1
+ 2:56.07    Compiling icu_collections v2.1.1 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\third_party\rust\icu_collections)
+ 2:56.40    Compiling unicode-bidi v0.3.15 (https://github.com/servo/unicode-bidi?rev=ca612daf1c08c53abe07327cb3e6ef6e0a760f0c#ca612daf)
+ 2:58.21    Compiling icu_provider v2.1.1
+ 2:59.53    Compiling hashbrown v0.16.999 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\build\rust\hashbrown)
+ 2:59.63    Compiling winapi v0.3.9
+ 3:00.13    Compiling icu_properties v2.1.2 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\third_party\rust\icu_properties)
+ 3:03.68    Compiling icu_normalizer v2.1.1 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\third_party\rust\icu_normalizer)
+ 3:08.90    Compiling utf8_iter v1.0.4 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\third_party\rust\utf8_iter)
+ 3:11.24    Compiling getrandom v0.3.3
+ 3:12.38    Compiling hashbrown v0.15.999 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\build\rust\hashbrown-0.15)
+ 3:13.09    Compiling indexmap v2.11.4
+ 3:14.26    Compiling memchr v2.7.4
+ 3:17.74    Compiling idna_adapter v1.2.1
+ 3:18.63    Compiling idna v1.1.0
+ 3:19.28    Compiling serde_json v1.0.149
+ 3:20.97    Compiling hashbrown v0.13.999 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\build\rust\hashbrown-0.13)
+ 3:21.56    Compiling url v2.5.7
+ 3:23.98    Compiling tempfile v3.27.0
+ 3:29.25 browser/app/pbproxy/private_browsing.exe.res
+ 3:33.50 browser/app/pbproxy/private_browsing.exe
+ 3:34.66 browser/app/firefox.exe.res
+ 3:38.96 browser/app/firefox.exe
+ 3:43.51 config/external/mozinference/mozinference.dll.res
+ 3:46.55 dom/media/fake-cdm/fake.dll.res
+ 3:46.61 dom/media/gmp-plugin-openh264/fakeopenh264.dll.res
+ 3:47.33 config/external/mozinference/mozinference.dll
+ 3:51.25    Compiling dirs-sys v0.3.7
+ 3:51.38 security/nss3.dll.res
+ 3:51.52 dom/media/fake-cdm/fake.dll
+ 3:51.75 dom/media/gmp-plugin-openh264/fakeopenh264.dll
+ 3:51.96    Compiling dirs v4.0.0
+ 3:52.04    Compiling mozilla-central-workspace-hack v0.1.0 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\build\workspace-hack)
+ 3:52.40    Compiling nmhproxy v0.1.0 (C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\browser\app\nmhproxy)
+ 3:53.35 security/nss3.dll
+ 3:54.23 third_party/angle/preprocessor_gn/preprocessor_gn.lib
+ 3:54.82 config/external/lgpllibs/lgpllibs.dll.res
+ 3:54.87 config/external/gkcodecs/gkcodecs.dll.res
+ 3:56.26 toolkit/components/telemetry/pingsender/pingsender.exe.res
+ 3:56.27 third_party/angle/translator_gn/translator_gn.lib
+ 3:56.32 config/external/gkcodecs/gkcodecs.dll
+ 3:56.36 config/external/lgpllibs/lgpllibs.dll
+ 3:56.50 accessible/interfaces/ia2/IA2Marshal.dll.res
+ 3:58.20 accessible/interfaces/msaa/AccessibleMarshal.dll.res
+ 3:59.09 toolkit/components/telemetry/pingsender/pingsender.exe
+ 3:59.20 accessible/interfaces/ia2/IA2Marshal.dll
+ 3:59.65 media/gmp-clearkey/0.1/clearkey.dll.res
+ 3:59.78 accessible/interfaces/msaa/AccessibleMarshal.dll
+ 4:01.01 media/gmp-clearkey/0.1/clearkey.dll
+ 4:01.05 security/nss/cmd/certutil/certutil.exe.res
+ 4:01.53 security/nss/cmd/pk12util/pk12util.exe.res
+ 4:01.60 security/nss/lib/softoken/softokn3.dll.res
+ 4:01.81 third_party/angle/libGLESv2_gn/libGLESv2.dll.res
+ 4:02.29 js/src/build/js_static.lib
+ 4:02.61 security/nss/cmd/certutil/certutil.exe
+ 4:03.05 security/nss/cmd/pk12util/pk12util.exe
+ 4:03.14 security/nss/lib/softoken/softokn3.dll
+ 4:03.30 third_party/angle/libGLESv2_gn/libGLESv2.dll
+ 4:04.65     Finished `release` profile [optimized] target(s) in 3m 31s
+ 4:05.59 media/ffvpx/libavutil/mozavutil.dll.res
+ 4:06.06 third_party/angle/libEGL_gn/libEGL.dll.res
+ 4:06.58 browser/app/nmhproxy/nmhproxy.exe
+ 4:07.42 media/ffvpx/libavutil/mozavutil.dll
+ 4:07.71 third_party/angle/libEGL_gn/libEGL.dll
+ 4:09.65 Microsoft (R) Macro Assembler (x64) Version 14.44.35228.0
+ 4:09.65 Copyright (C) Microsoft Corporation.  All rights reserved.
+ 4:09.67  Assembling: C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/security/nss/lib/freebl/arcfour-amd64-masm.asm
+ 4:10.06 Microsoft (R) Macro Assembler (x64) Version 14.44.35228.0
+ 4:10.06 Copyright (C) Microsoft Corporation.  All rights reserved.
+ 4:10.10  Assembling: C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/security/nss/lib/freebl/mpi/mp_comba_amd64_masm.asm
+ 4:10.51 Microsoft (R) Macro Assembler (x64) Version 14.44.35228.0
+ 4:10.51 Copyright (C) Microsoft Corporation.  All rights reserved.
+ 4:10.52  Assembling: C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/security/nss/lib/freebl/mpi/mpi_amd64_masm.asm
+ 4:11.21 media/ffvpx/libavcodec/mozavcodec.dll.res
+ 4:11.28 toolkit/library/build/xul.dll.res
+ 4:13.14 media/ffvpx/libavcodec/mozavcodec.dll
+ 4:13.24 toolkit/library/build/xul.dll
+ 4:20.95 security/nss/lib/freebl/freebl3.dll.res
+ 4:22.67 security/nss/lib/freebl/freebl3.dll
+ 4:49.56   Input File Reading:            4558 ms ( 12.6%)
+ 4:49.56   GC:                            9399 ms ( 26.0%)
+ 4:49.56   ICF:                            689 ms (  1.9%)
+ 4:49.56   Code Layout:                    831 ms (  2.3%)
+ 4:49.56   Commit Output File:              15 ms (  0.0%)
+ 4:49.56   PDB Emission (Cumulative):    18118 ms ( 50.2%)
+ 4:49.56     Add Objects:                13336 ms ( 36.9%)
+ 4:49.56       Global Type Hashing:       5701 ms ( 15.8%)
+ 4:49.56       GHash Type Merging:        4152 ms ( 11.5%)
+ 4:49.56       Symbol Merging:            3468 ms (  9.6%)
+ 4:49.56     Publics Stream Layout:        180 ms (  0.5%)
+ 4:49.56     TPI Stream Layout:             48 ms (  0.1%)
+ 4:49.56     Commit to Disk:              4102 ms ( 11.4%)
+ 4:49.56 --------------------------------------------------
+ 4:49.56 Total Linking Time:             36104 ms (100.0%)
+ 4:51.92 js/xpconnect/shell/xpcshell.exe.res
+ 4:51.98 ipc/app/plugin-container.exe.res
+ 4:52.83 js/xpconnect/shell/xpcshell.exe
+ 4:52.90 ipc/app/plugin-container.exe
+ 4:54.24 ./channel-prefs.js.stub
+ 4:54.27 ./run.js.stub
+ 4:54.28 ./bug1081239-cmbchina.com.js.stub
+ 4:54.29 ./bug1280834-bankofamerica.com.js.stub
+ 4:54.30 ./bug1448747-FastClick_breakage.js.stub
+ 4:54.31 ./bug1457335-histography.io.js.stub
+ 4:55.48 ./bug1575000-apply.lloydsbank.co.uk-fix_misaligned_radio_buttons.css.stub
+ 4:55.87 ./bug1579159-m.tailieu.vn.js.stub
+ 4:55.88 ./bug1610046-diverse.direct-fix_image_flickering.css.stub
+ 4:55.94 ./bug1610344-directv.com.co-hide_browser_notice.css.stub
+ 4:55.95 ./bug1709653-Office_365_email_handling_prompt.js.stub
+ 4:56.00 ./bug1718366-smugmug.com-fix_image_flickering.css.stub
+ 4:56.19 ./bug1724868-news.yahoo.co.jp-1.js.stub
+ 4:57.28 ./bug1724868-news.yahoo.co.jp.js.stub
+ 4:57.48 ./bug1729435-milkbarstore.com-fix_cart_quantities.css.stub
+ 4:57.51 ./bug1741234-patient.alphalabs.ca-unhide_continue_button.css.stub
+ 4:57.55 ./bug1769762-tiktok.com_broken_comments.js.stub
+ 4:57.56 ./bug1770962-coldwellbankerhomes.com-fix_stretched_property_images.css.stub
+ 4:57.72 ./bug1774005-Sites_relying_on_window.InstallTrigger.js.stub
+ 4:57.95 ./bug1779908-play.google.com-hide_extra_scrollbars.css.stub
+ 4:58.94 ./bug1799968-www.samsung.com_scrolling_fix.js.stub
+ 4:58.97 ./bug1815733-Office_365_Outlook_locations.js.stub
+ 4:59.01 ./bug1815836-All_international_Nintendo_domains.js.stub
+ 4:59.05 ./bug1818818-FastClick_breakage_legacy.js.stub
+ 4:59.08 ./bug1830307-cnn.com-fix_blank_pages_when_printing.css.stub
+ 4:59.37 ./bug1836872-docs.google.com-fix_inaccessible_menus.css.stub
+ 4:59.58 ./bug1841730-www.korg.com.js.stub
+ 5:00.53 ./bug1842437-YouTube_back_forward_fix.js.stub
+ 5:00.55 ./bug1845299-Google_Slides-hide_extra_scrollbars.css.stub
+ 5:00.56 ./bug1848849-theaa.com-fix_blank_print_preview.css.stub
+ 5:00.57 ./bug1854165-Sites_relying_on_there_being_no_window.InstallTrigger.js.stub
+ 5:00.61 ./bug1860417-www.samsung.com_images_fix.js.stub
+ 5:01.01 ./bug1873166-nsandi.com-hide_browser_notice.css.stub
+ 5:01.28 ./bug1886293-Future_PLC_websites-fix_trending_scrollbar.css.stub
+ 5:02.02 ./bug1886566-quezoncity.gov.ph-fix_invisible_iframe.css.stub
+ 5:02.03 ./bug1886616-www.six-group.com-unhide_selected_inputs.css.stub
+ 5:02.07 ./bug1891016-usps.com-fix_terms_and_conditions_checkboxes.css.stub
+ 5:02.14 ./bug1895051-www.zhihu.com-fix_unclickable_directory_buttons.css.stub
+ 5:02.16 ./bug1896571-gracobaby.ca-unlock-scrolling.css.stub
+ 5:02.60 ./bug1898915-locator.dhl.com-hide_browser_notice.css.stub
+ 5:02.88 ./bug1898929-app.sessionlinkpro.com.js.stub
+ 5:03.52 ./bug1898944-copyleaks.com-hide_browser_notice.css.stub
+ 5:03.57 ./bug1898946-transcrib.io.js.stub
+ 5:03.58 ./bug1898951-hexagame.io.js.stub
+ 5:03.68 ./bug1898952-digits.t-mobile.com.js.stub
+ 5:03.71 ./bug1898983-elibrary.ferc.gov.js.stub
+ 5:04.13 ./bug1898996-oculus.com_and_meta.com.js.stub
+ 5:04.43 ./bug1899053-www.free4talk.com.js.stub
+ 5:05.12 ./bug1899054-icorrectproof.com.js.stub
+ 5:05.28 ./bug1899059-bankmandiri.co.id.js.stub
+ 5:05.45 ./bug1899063-onlinestep.pgc.edu-hide_browser_notice.css.stub
+ 5:05.47 ./bug1899829-animeflv.net-fix-premiere-labels.css.stub
+ 5:05.50 ./bug1899930-africanews.com-hide_browser_notice.css.stub
+ 5:06.10 ./bug1902379-adl.edu.tw.js.stub
+ 5:06.46 ./bug1902385-bithumb.com-hide_browser_notice.css.stub
+ 5:07.18 ./bug1902388-clinic.platomedical.com-hide_browser_notice.css.stub
+ 5:07.24 ./bug1902398-cloud-login.sigmacare.com-hide_browser_notice.css.stub
+ 5:07.25 ./bug1902399-recochoku.jp.js.stub
+ 5:07.32 ./bug1902405-soffice.11st.co.kr-hide_browser_notice.css.stub
+ 5:07.37 ./bug1902406-sp.hi.co.kr.js.stub
+ 5:08.01 ./bug1902407-www.sigadoc.mt.gov.br.js.stub
+ 5:08.61 ./bug1902415-kaigetsu.staysee.jp-hide_browser_notice.css.stub
+ 5:09.48 ./bug1902416-acionafacil.com.br.js.stub
+ 5:09.65 ./bug1902419-jamsune.com.js.stub
+ 5:09.73 ./bug1902520-www.keisan.nta.go.jp.js.stub
+ 5:09.87 ./bug1903480-ace7.acecombat.jp.js.stub
+ 5:10.18 ./bug1905069-one.geekie.com.br.js.stub
+ 5:10.36 ./bug1910292-ssd.skhynix.com-fix_image_flickering.css.stub
+ 5:10.91 ./bug1911243-tsu-results.rf.gd-fix-table-headers.css.stub
+ 5:11.19 ./bug1911253-qq.com-unhide-checkboxes.css.stub
+ 5:11.27 ./bug1913668-workbench.researchallofus.org-hide-browser-notice.css.stub
+ 5:11.40 ./bug1918604-g1.globo.com_Caca_Palavras-fix_clipped_buttons.css.stub
+ 5:11.73 ./bug1918995-calculator.net-hide-copypaste-ui-for-buttons.css.stub
+ 5:11.84 ./bug1919263-www.nbcsports.com.js.stub
+ 5:12.20 ./bug1922498-ilgeniodellapizza.com.js.stub
+ 5:12.79 ./bug1924334-neopets.com-fix_content_width.css.stub
+ 5:13.26 ./bug1925508-developer.apple.com-fallback_for_css_zoom.css.stub
+ 5:13.38 ./bug1928605-votermaps.org-center-map-icons.css.stub
+ 5:13.41 ./bug1928941-oasis.decart.ai.js.stub
+ 5:13.69 ./bug1930440-online.singaporepools.com.js.stub
+ 5:13.92 ./bug1931538-buzzfeed.com-card_game_fix.css.stub
+ 5:14.57 ./bug1934534-thnet.gov.cn.js.stub
+ 5:15.07 ./bug1934567-port8.fi-fix_scrolling.css.stub
+ 5:15.88 ./bug1934908-www.cbsnews.com.js.stub
+ 5:16.00 ./bug1936429-diadora.com-hide-extra-scrollbars.css.stub
+ 5:16.20 ./bug1939248-rosasthai.com.js.stub
+ 5:16.64 ./bug1940173-bambulab.com-fix_image_flickering.css.stub
+ 5:17.25 ./bug1941530-climate.rutgers.edu-fix-broken-images.css.stub
+ 5:18.18 ./bug1942292-beterbed.nl-hide_extra_scrollbars.css.stub
+ 5:18.70 ./bug1943987-andisearch.com-fix-offscreen-elements.css.stub
+ 5:19.51 ./bug1944518-app.powerbi.com-hide_extra_scrollbars.css.stub
+ 5:19.66 ./bug1944518-app.powerbi.com.js.stub
+ 5:19.68 ./bug1944727-linkedin.com-fix-dark-overlay.css.stub
+ 5:20.22 ./bug1945019-order.mealkeyway.com.js.stub
+ 5:21.02 ./bug1945438-tiktok.com_extra_scrollbars-hide-extra-scrollbars.css.stub
+ 5:21.98 ./bug1946409-www.lush.com-fix_cookie_banner.css.stub
+ 5:22.43 ./bug1947105-pexels.com-nudge_thanks_popup_onscreen.css.stub
+ 5:23.12 ./bug1947979-www.shazam.com-hide_extra_scrollbars.css.stub
+ 5:23.30 ./bug1949466-lapalabradeldia.com-fix-vanishing-letters.css.stub
+ 5:23.36 ./bug1950053-omegleapp.me-fix_scrollbars.css.stub
+ 5:23.97 ./bug1950282-f1tv.formula1.com-1.js.stub
+ 5:24.84 ./bug1950282-f1tv.formula1.com.js.stub
+ 5:25.76 ./bug1951055-calcoastcu.org-hide_browser_notice.css.stub
+ 5:26.39 ./bug1953077-Nintendo_movie_guidebook-fix_blank_movie_guidebook.css.stub
+ 5:26.91 ./bug1954002-advancedmd.com.js.stub
+ 5:27.16 ./bug1954144-td.com-fix_scrollbars.css.stub
+ 5:27.21 ./bug1955932-coopvoce.it-fix_broken_radio_buttons.css.stub
+ 5:27.83 ./bug1959598-signal-tech.com.js.stub
+ 5:28.68 ./bug1960294-firstenergycorp.com-hide_browser_notice.css.stub
+ 5:29.46 ./bug1963270-app.kosmi.io.js.stub
+ 5:30.16 ./bug1966330-salling.dk-fix_mobile_filter_scrolling.css.stub
+ 5:30.47 ./bug1966377-nvidia.com-fix_overflowing_layout.css.stub
+ 5:30.75 ./bug1966585-hiskin.care-unhide_missing_content.css.stub
+ 5:30.78 ./bug1970810-camper-van-week-end.fr.js.stub
+ 5:31.48 ./bug1973976-iweather.gov.vn-fix_narrow_interface.css.stub
+ 5:32.38 ./bug1975651-comic.k-manga.jp.js.stub
+ 5:33.06 ./bug1977440-firesmoke.ca-fix_image_flickering.css.stub
+ 5:33.91 ./bug1978572-store.renishaw.com-fix_range_sliders.css.stub
+ 5:34.20 ./bug1980382-www.fidrec.com.sg-fix_radio_buttons.css.stub
+ 5:34.47 ./bug1981995-mygeha.com-fix_location_section_layout.css.stub
+ 5:34.49 ./bug1982295-hall.ssjj.cn-fix_layout.css.stub
+ 5:35.10 ./bug1983538-incontrol.landrover.com.js.stub
+ 5:36.07 ./bug1986438-gamma.app.js.stub
+ 5:36.78 ./bug1993452-www.lee.in-fix_product_image_hover_zoom.css.stub
+ 5:37.54 ./bug1993453-www.dockers.in-fix_product_image_hover_zoom.css.stub
+ 5:37.87 ./bug1993454-www.wrangler.in-fix_product_image_hover_zoom.css.stub
+ 5:37.92 ./bug1994062-managetrips.jetblue.com-fix_only_one_page_printing.css.stub
+ 5:38.14 ./bug1994704-avlguest.justice.nsw.gov.au.js.stub
+ 5:38.75 ./bug1995452-polymarket.com-hide_extra_scrollbars.css.stub
+ 5:39.66 ./bug1997575-perplexity.ai.js.stub
+ 5:40.52 ./bug1998361-doctolib.de-hide_browser_notice.css.stub
+ 5:41.22 ./bug1999770-configuraraparelhos.claro.com.br-unhide_phone_description.css.stub
+ 5:41.43 ./bug2000558-www.jal.co.jp-fix_table_rendering.css.stub
+ 5:41.57 ./bug2000906-teams.microsoft.com.js.stub
+ 5:41.60 ./bug2003019-jw.org-fix_ruby_text_linebreaks.css.stub
+ 5:42.61 ./bug2003826-tjoy.jp-fix_broken_zoom.css.stub
+ 5:43.30 ./bug2004610-character.ai-fix_broken_italics.css.stub
+ 5:44.29 ./bug2005520-portal.adtpulse.com-hide_browser_notice.css.stub
+ 5:44.66 ./bug2006036-fbo.fubon.com.js.stub
+ 5:45.09 ./bug2008115-pge.com-hide_browser_notice.css.stub
+ 5:45.33 ./bug2009187-deadpixeltest.org-fix_popup_position.css.stub
+ 5:45.43 ./bug2009358-stgguaiba.com.br-fix_table_layout.css.stub
+ 5:46.32 ./bug2009389-anyto.imyfone.com-fix_table_of_contents_height.css.stub
+ 5:46.99 ./bug2010102-osmosis.org-center_pages.css.stub
+ 5:47.97 ./bug2011819-ogcrush.com-fix_slick_slide_height.css.stub
+ 5:48.49 ./bug2011862-copilot.zenwork.com.js.stub
+ 5:48.77 ./bug2011898-vanguard.com-fix_obscured_inputs.css.stub
+ 5:49.05 ./bug2012708-myordbok.com-fix_layout.css.stub
+ 5:49.14 ./bug2012760-snowplowmap.a2gov.org-fix_ticker_performance.css.stub
+ 5:50.22 ./bug2012789-zoopla.co.uk.js.stub
+ 5:50.90 ./bug2015406-tiktok.com-fix_reply_button.css.stub
+ 5:51.59 ./bug2015962-usbank.com-fix_minimum_font_size.css.stub
+ 5:52.37 ./bug2016030-prodamus.ru-fix_hidden_content.css.stub
+ 5:52.62 ./bug2018892-museumofpragueai.com-hide_mic_icon.css.stub
+ 5:52.77 ./bug2018892-museumofpragueai.com.js.stub
+ 5:52.91 ./bug2019231-setmore.com.js.stub
+ 5:54.14 ./bug2020285-Eurocontrol_Network_Operations_Portal.js.stub
+ 5:54.79 ./bug2021019-rudder.taleez.com-fix_overlapping_content.css.stub
+ 5:55.44 ./bug2025249-infyspringboard.onwingspan.com-hide_browser_notice.css.stub
+ 5:56.14 ./bug2029246-discord.com-fix_scrollbars.css.stub
+ 5:56.36 ./bug2031646-www.interview.micro1.ai.js.stub
+ 5:56.41 ./bug2034409-www.wanyiwan.top.js.stub
+ 5:56.49 ./bug2038272-wowow.co.jp-fix_partly_offscreen_searchbar.css.stub
+ 5:58.00 ./bug2040371-keywords.smarthr.jp-hide_browser_notice.css.stub
+ 5:58.65 ./bug2041215-vitra.com.tr-fix_zero_width_product_images.css.stub
+ 5:59.18 ./bug2044261-doubao.com-hide_browser_notice.css.stub
+ 5:59.70 ./bug2044288-www.kuaishou.com-fix_missing_video_thumbnails.css.stub
+ 5:59.85 ./bug2045731-resultadosegundavuelta.onpe.gob.pe.js.stub
+ 5:60.00 ./bug2046741-mylabmastering.pearson.com-hide_unsupported_modal.css.stub
+ 6:00.03 ./bug2051501-community.acer.com-fix_clipped_tables.css.stub
+ 6:01.68 ./run.js.stub
+ 6:02.39 ./bug1081239-cmbchina.com.js.stub
+ 6:02.74 ./bug1280834-bankofamerica.com.js.stub
+ 6:03.17 ./bug1448747-FastClick_breakage.js.stub
+ 6:03.52 ./bug1457335-histography.io.js.stub
+ 6:03.55 ./bug1575000-apply.lloydsbank.co.uk-fix_misaligned_radio_buttons.css.stub
+ 6:03.74 ./bug1579159-m.tailieu.vn.js.stub
+ 6:05.41 ./bug1610046-diverse.direct-fix_image_flickering.css.stub
+ 6:05.79 ./bug1610344-directv.com.co-hide_browser_notice.css.stub
+ 6:05.99 ./bug1709653-Office_365_email_handling_prompt.js.stub
+ 6:06.00 ./bug1718366-smugmug.com-fix_image_flickering.css.stub
+ 6:06.06 ./bug1724868-news.yahoo.co.jp-1.js.stub
+ 6:06.13 ./bug1724868-news.yahoo.co.jp.js.stub
+ 6:06.97 ./bug1729435-milkbarstore.com-fix_cart_quantities.css.stub
+ 6:07.42 ./bug1741234-patient.alphalabs.ca-unhide_continue_button.css.stub
+ 6:07.46 ./bug1769762-tiktok.com_broken_comments.js.stub
+ 6:07.50 ./bug1770962-coldwellbankerhomes.com-fix_stretched_property_images.css.stub
+ 6:07.63 ./bug1774005-Sites_relying_on_window.InstallTrigger.js.stub
+ 6:07.67 ./bug1779908-play.google.com-hide_extra_scrollbars.css.stub
+ 6:08.52 ./bug1799968-www.samsung.com_scrolling_fix.js.stub
+ 6:08.90 ./bug1815733-Office_365_Outlook_locations.js.stub
+ 6:08.92 ./bug1815836-All_international_Nintendo_domains.js.stub
+ 6:08.96 ./bug1818818-FastClick_breakage_legacy.js.stub
+ 6:09.21 ./bug1830307-cnn.com-fix_blank_pages_when_printing.css.stub
+ 6:09.24 ./bug1836872-docs.google.com-fix_inaccessible_menus.css.stub
+ 6:10.10 ./bug1841730-www.korg.com.js.stub
+ 6:10.43 ./bug1842437-YouTube_back_forward_fix.js.stub
+ 6:10.44 ./bug1845299-Google_Slides-hide_extra_scrollbars.css.stub
+ 6:10.52 ./bug1848849-theaa.com-fix_blank_print_preview.css.stub
+ 6:10.68 ./bug1854165-Sites_relying_on_there_being_no_window.InstallTrigger.js.stub
+ 6:10.70 ./bug1860417-www.samsung.com_images_fix.js.stub
+ 6:10.87 ./bug1873166-nsandi.com-hide_browser_notice.css.stub
+ 6:11.66 ./bug1886293-Future_PLC_websites-fix_trending_scrollbar.css.stub
+ 6:11.90 ./bug1886566-quezoncity.gov.ph-fix_invisible_iframe.css.stub
+ 6:11.93 ./bug1886616-www.six-group.com-unhide_selected_inputs.css.stub
+ 6:12.09 ./bug1891016-usps.com-fix_terms_and_conditions_checkboxes.css.stub
+ 6:12.13 ./bug1895051-www.zhihu.com-fix_unclickable_directory_buttons.css.stub
+ 6:12.33 ./bug1896571-gracobaby.ca-unlock-scrolling.css.stub
+ 6:12.51 ./bug1898915-locator.dhl.com-hide_browser_notice.css.stub
+ 6:13.22 ./bug1898929-app.sessionlinkpro.com.js.stub
+ 6:13.44 ./bug1898944-copyleaks.com-hide_browser_notice.css.stub
+ 6:13.51 ./bug1898946-transcrib.io.js.stub
+ 6:13.52 ./bug1898951-hexagame.io.js.stub
+ 6:13.79 ./bug1898952-digits.t-mobile.com.js.stub
+ 6:13.83 ./bug1898983-elibrary.ferc.gov.js.stub
+ 6:13.94 ./bug1898996-oculus.com_and_meta.com.js.stub
+ 6:14.70 ./bug1899053-www.free4talk.com.js.stub
+ 6:14.98 ./bug1899054-icorrectproof.com.js.stub
+ 6:15.02 ./bug1899059-bankmandiri.co.id.js.stub
+ 6:15.08 ./bug1899063-onlinestep.pgc.edu-hide_browser_notice.css.stub
+ 6:15.28 ./bug1899829-animeflv.net-fix-premiere-labels.css.stub
+ 6:15.31 ./bug1899930-africanews.com-hide_browser_notice.css.stub
+ 6:15.48 ./bug1902379-adl.edu.tw.js.stub
+ 6:16.20 ./bug1902385-bithumb.com-hide_browser_notice.css.stub
+ 6:16.54 ./bug1902388-clinic.platomedical.com-hide_browser_notice.css.stub
+ 6:16.58 ./bug1902398-cloud-login.sigmacare.com-hide_browser_notice.css.stub
+ 6:16.67 ./bug1902399-recochoku.jp.js.stub
+ 6:16.69 ./bug1902405-soffice.11st.co.kr-hide_browser_notice.css.stub
+ 6:16.79 ./bug1902406-sp.hi.co.kr.js.stub
+ 6:17.09 ./bug1902407-www.sigadoc.mt.gov.br.js.stub
+ 6:17.76 ./bug1902415-kaigetsu.staysee.jp-hide_browser_notice.css.stub
+ 6:18.04 ./bug1902416-acionafacil.com.br.js.stub
+ 6:18.12 ./bug1902419-jamsune.com.js.stub
+ 6:18.16 ./bug1902520-www.keisan.nta.go.jp.js.stub
+ 6:18.22 ./bug1903480-ace7.acecombat.jp.js.stub
+ 6:18.24 ./bug1905069-one.geekie.com.br.js.stub
+ 6:18.65 ./bug1910292-ssd.skhynix.com-fix_image_flickering.css.stub
+ 6:19.32 ./bug1911243-tsu-results.rf.gd-fix-table-headers.css.stub
+ 6:19.51 ./bug1911253-qq.com-unhide-checkboxes.css.stub
+ 6:19.59 ./bug1913668-workbench.researchallofus.org-hide-browser-notice.css.stub
+ 6:19.63 ./bug1918604-g1.globo.com_Caca_Palavras-fix_clipped_buttons.css.stub
+ 6:19.84 ./bug1918995-calculator.net-hide-copypaste-ui-for-buttons.css.stub
+ 6:19.92 ./bug1919263-www.nbcsports.com.js.stub
+ 6:20.30 ./bug1922498-ilgeniodellapizza.com.js.stub
+ 6:20.93 ./bug1924334-neopets.com-fix_content_width.css.stub
+ 6:21.07 ./bug1925508-developer.apple.com-fallback_for_css_zoom.css.stub
+ 6:21.18 ./bug1928605-votermaps.org-center-map-icons.css.stub
+ 6:21.26 ./bug1928941-oasis.decart.ai.js.stub
+ 6:21.44 ./bug1930440-online.singaporepools.com.js.stub
+ 6:21.50 ./bug1931538-buzzfeed.com-card_game_fix.css.stub
+ 6:21.85 ./bug1934534-thnet.gov.cn.js.stub
+ 6:22.40 ./bug1934567-port8.fi-fix_scrolling.css.stub
+ 6:22.55 ./bug1934908-www.cbsnews.com.js.stub
+ 6:22.75 ./bug1936429-diadora.com-hide-extra-scrollbars.css.stub
+ 6:22.81 ./bug1939248-rosasthai.com.js.stub
+ 6:22.90 ./bug1940173-bambulab.com-fix_image_flickering.css.stub
+ 6:22.92 ./bug1941530-climate.rutgers.edu-fix-broken-images.css.stub
+ 6:23.46 ./bug1942292-beterbed.nl-hide_extra_scrollbars.css.stub
+ 6:24.10 ./bug1943987-andisearch.com-fix-offscreen-elements.css.stub
+ 6:24.31 ./bug1944518-app.powerbi.com-hide_extra_scrollbars.css.stub
+ 6:25.08 ./bug1944518-app.powerbi.com.js.stub
+ 6:25.21 ./bug1944727-linkedin.com-fix-dark-overlay.css.stub
+ 6:25.34 ./bug1945019-order.mealkeyway.com.js.stub
+ 6:25.49 ./bug1945438-tiktok.com_extra_scrollbars-hide-extra-scrollbars.css.stub
+ 6:26.87 ./bug1946409-www.lush.com-fix_cookie_banner.css.stub
+ 6:27.69 ./bug1947105-pexels.com-nudge_thanks_popup_onscreen.css.stub
+ 6:27.92 ./bug1947979-www.shazam.com-hide_extra_scrollbars.css.stub
+ 6:28.54 ./bug1949466-lapalabradeldia.com-fix-vanishing-letters.css.stub
+ 6:28.71 ./bug1950053-omegleapp.me-fix_scrollbars.css.stub
+ 6:28.78 ./bug1950282-f1tv.formula1.com-1.js.stub
+ 6:28.85 ./bug1950282-f1tv.formula1.com.js.stub
+ 6:30.55 ./bug1951055-calcoastcu.org-hide_browser_notice.css.stub
+ 6:31.37 ./bug1953077-Nintendo_movie_guidebook-fix_blank_movie_guidebook.css.stub
+ 6:31.45 ./bug1954002-advancedmd.com.js.stub
+ 6:32.12 ./bug1954144-td.com-fix_scrollbars.css.stub
+ 6:32.16 ./bug1955932-coopvoce.it-fix_broken_radio_buttons.css.stub
+ 6:32.19 ./bug1959598-signal-tech.com.js.stub
+ 6:32.29 ./bug1960294-firstenergycorp.com-hide_browser_notice.css.stub
+ 6:34.09 ./bug1963270-app.kosmi.io.js.stub
+ 6:34.73 ./bug1966330-salling.dk-fix_mobile_filter_scrolling.css.stub
+ 6:34.98 ./bug1966377-nvidia.com-fix_overflowing_layout.css.stub
+ 6:35.57 ./bug1966585-hiskin.care-unhide_missing_content.css.stub
+ 6:35.63 ./bug1970810-camper-van-week-end.fr.js.stub
+ 6:35.69 ./bug1973976-iweather.gov.vn-fix_narrow_interface.css.stub
+ 6:35.88 ./bug1975651-comic.k-manga.jp.js.stub
+ 6:37.73 ./bug1977440-firesmoke.ca-fix_image_flickering.css.stub
+ 6:38.40 ./bug1978572-store.renishaw.com-fix_range_sliders.css.stub
+ 6:38.49 ./bug1980382-www.fidrec.com.sg-fix_radio_buttons.css.stub
+ 6:39.15 ./bug1981995-mygeha.com-fix_location_section_layout.css.stub
+ 6:39.17 ./bug1982295-hall.ssjj.cn-fix_layout.css.stub
+ 6:39.31 ./bug1983538-incontrol.landrover.com.js.stub
+ 6:39.46 ./bug1986438-gamma.app.js.stub
+ 6:41.44 ./bug1993452-www.lee.in-fix_product_image_hover_zoom.css.stub
+ 6:41.93 ./bug1993453-www.dockers.in-fix_product_image_hover_zoom.css.stub
+ 6:42.03 ./bug1993454-www.wrangler.in-fix_product_image_hover_zoom.css.stub
+ 6:42.68 ./bug1994062-managetrips.jetblue.com-fix_only_one_page_printing.css.stub
+ 6:42.74 ./bug1994704-avlguest.justice.nsw.gov.au.js.stub
+ 6:42.86 ./bug1995452-polymarket.com-hide_extra_scrollbars.css.stub
+ 6:43.02 ./bug1997575-perplexity.ai.js.stub
+ 6:45.08 ./bug1998361-doctolib.de-hide_browser_notice.css.stub
+ 6:45.57 ./bug1999770-configuraraparelhos.claro.com.br-unhide_phone_description.css.stub
+ 6:45.67 ./bug2000558-www.jal.co.jp-fix_table_rendering.css.stub
+ 6:46.24 ./bug2000906-teams.microsoft.com.js.stub
+ 6:46.27 ./bug2003019-jw.org-fix_ruby_text_linebreaks.css.stub
+ 6:46.44 ./bug2003826-tjoy.jp-fix_broken_zoom.css.stub
+ 6:46.67 ./bug2004610-character.ai-fix_broken_italics.css.stub
+ 6:48.63 ./bug2005520-portal.adtpulse.com-hide_browser_notice.css.stub
+ 6:49.07 ./bug2006036-fbo.fubon.com.js.stub
+ 6:49.16 ./bug2008115-pge.com-hide_browser_notice.css.stub
+ 6:49.80 ./bug2009187-deadpixeltest.org-fix_popup_position.css.stub
+ 6:49.91 ./bug2009358-stgguaiba.com.br-fix_table_layout.css.stub
+ 6:49.94 ./bug2009389-anyto.imyfone.com-fix_table_of_contents_height.css.stub
+ 6:50.15 ./bug2010102-osmosis.org-center_pages.css.stub
+ 6:52.27 ./bug2011819-ogcrush.com-fix_slick_slide_height.css.stub
+ 6:52.71 ./bug2011862-copilot.zenwork.com.js.stub
+ 6:52.81 ./bug2011898-vanguard.com-fix_obscured_inputs.css.stub
+ 6:53.29 ./bug2012708-myordbok.com-fix_layout.css.stub
+ 6:53.46 ./bug2012760-snowplowmap.a2gov.org-fix_ticker_performance.css.stub
+ 6:53.52 ./bug2012789-zoopla.co.uk.js.stub
+ 6:53.80 ./bug2015406-tiktok.com-fix_reply_button.css.stub
+ 6:55.88 ./bug2015962-usbank.com-fix_minimum_font_size.css.stub
+ 6:56.26 ./bug2016030-prodamus.ru-fix_hidden_content.css.stub
+ 6:56.36 ./bug2018892-museumofpragueai.com-hide_mic_icon.css.stub
+ 6:56.62 ./bug2018892-museumofpragueai.com.js.stub
+ 6:57.02 ./bug2019231-setmore.com.js.stub
+ 6:57.10 ./bug2020285-Eurocontrol_Network_Operations_Portal.js.stub
+ 6:57.34 ./bug2021019-rudder.taleez.com-fix_overlapping_content.css.stub
+ 6:59.66 ./bug2025249-infyspringboard.onwingspan.com-hide_browser_notice.css.stub
+ 6:59.69 ./bug2029246-discord.com-fix_scrollbars.css.stub
+ 6:59.95 ./bug2031646-www.interview.micro1.ai.js.stub
+ 7:00.21 ./bug2034409-www.wanyiwan.top.js.stub
+ 7:00.60 ./bug2038272-wowow.co.jp-fix_partly_offscreen_searchbar.css.stub
+ 7:00.68 ./bug2040371-keywords.smarthr.jp-hide_browser_notice.css.stub
+ 7:00.96 ./bug2041215-vitra.com.tr-fix_zero_width_product_images.css.stub
+ 7:03.16 ./bug2044261-doubao.com-hide_browser_notice.css.stub
+ 7:03.21 ./bug2044288-www.kuaishou.com-fix_missing_video_thumbnails.css.stub
+ 7:03.54 ./bug2045731-resultadosegundavuelta.onpe.gob.pe.js.stub
+ 7:04.14 ./bug2046741-mylabmastering.pearson.com-hide_unsupported_modal.css.stub
+ 7:04.25 ./bug2051501-community.acer.com-fix_clipped_tables.css.stub
+ 7:06.77 ./manifest.json.stub
+ 7:07.03 ./manifest.json.stub
+ 7:07.34 ./manifest.json.stub
+ 7:10.06 ./node.stub.stub
+ 7:10.19 ./node.stub.stub
+ 7:10.63 ./node.stub.stub
+ 7:10.70 ./node.stub.stub
+ 7:15.89 ./node.stub.stub
+ 7:16.83 ./node.stub.stub
+ 7:18.15 ./node.stub.stub
+ 7:19.68 ./node.stub.stub
+ 7:19.78 ./node.stub.stub
+ 7:20.60 ./node.stub.stub
+ 7:20.68 ./node.stub.stub
+ 7:20.71 ./node.stub.stub
+ 7:22.34 ./node.stub.stub
+ 7:22.63 ./node.stub.stub
+ 7:22.90 ./node.stub.stub
+ 7:23.14 ./node.stub.stub
+ 7:23.26 ./node.stub.stub
+ 7:23.32 ./node.stub.stub
+ 7:23.53 ./node.stub.stub
+ 7:25.86 ./node.stub.stub
+ 7:26.13 ./node.stub.stub
+ 7:26.16 ./node.stub.stub
+ 7:26.41 ./node.stub.stub
+ 7:26.44 ./node.stub.stub
+ 7:26.52 ./node.stub.stub
+ 7:27.01 ./node.stub.stub
+ 7:28.43 ./node.stub.stub
+ 7:28.59 ./node.stub.stub
+ 7:28.77 ./node.stub.stub
+ 7:28.98 ./node.stub.stub
+ 7:29.39 ./node.stub.stub
+ 7:29.52 ./node.stub.stub
+ 7:29.63 ./node.stub.stub
+ 7:29.69 ./node.stub.stub
+ 7:30.93 ./node.stub.stub
+ 7:31.27 ./event-list.json.stub
+ 7:31.54 ./reserved-js-words.js.stub
+ 7:32.23 Successfully generated event list for DevTools
+ 7:34.86 ./last_modified.json.stub
+ 7:35.07 ./aboutNetErrorCodes.js.stub
+ 7:35.17 ./lib.gecko.glean.d.ts.stub
+ 7:35.58 ./FeatureManifest.sys.mjs.stub
+ 7:35.69 ./PromiseWorker.js.stub
+ 7:35.90 ./PromiseWorker.mjs.stub
+ 7:36.01 ./RFPTargetConstants.sys.mjs.stub
+ 7:36.93 ./ScalarArtifactDefinitions.json.stub
+ 7:37.00 ./EventArtifactDefinitions.json.stub
+ 7:37.01 ./dependentlibs.list.stub
+ 7:37.15 ./multilocale.txt.stub
+ 7:38.40 ./built_in_addons.json.stub
+ 7:39.71 ./error_list.json.stub
+ 7:57.75 ./buildid.h.stub
+ 7:57.80 ./source-repo.h.stub
+ 8:11.33 ./application.ini.stub
+ 8:11.53 config/makefiles/xpidl/necko.xpt
+ 8:18.44 ./application.ini.h.stub
+ 8:29.47 necko_deps_built = C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/mozIThirdPartyUtil.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAndroidContentInputStream.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIArrayBufferInputStream.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAsyncStreamCopier.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAsyncStreamCopier2.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAsyncVerifyRedirectCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthInformation.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthModule.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPrompt.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPrompt2.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPromptAdapterFactory.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPromptCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIAuthPromptProvider.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIBackgroundFileSaver.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIBaseChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIBufferedStreams.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIByteRangeRequest.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICacheInfoChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICachingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICancelable.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsICaptivePortalService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIChannelEventSink.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIChildChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIClassOfService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIClassifiedChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIContentSniffer.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDHCPClient.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDashboard.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDashboardEventNotifier.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIDownloader.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIEncodedChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIExternalProtocolHandler.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIFileStreams.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIFileURL.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIForcePendingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIFormPOSTActionChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIHttpAuthenticatorCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIIOService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIIncrementalDownload.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIIncrementalStreamLoader.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIInputStreamChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIInputStreamPump.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIInterceptionInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadContextInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadGroup.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadGroupChild.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsILoadInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIMIMEInputStream.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIMockNetworkLayerController.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIMultiPartChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINestedURI.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetAddr.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetUtil.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkConnectivityService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkInfoService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkInterceptController.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINetworkLinkService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsINullChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIParentChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIParentRedirectingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPermission.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPermissionManager.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPrivateBrowsingChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProgressEventSink.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIPrompt.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolHandler.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyCallback.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyFilter.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyService.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProtocolProxyService2.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProxiedChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProxiedProtocolHandler.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIProxyInfo.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRandomGenerator.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRedirectChannelRegistrar.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRedirectHistoryEntry.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRedirectResultListener.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequest.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequestContext.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequestObserver.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIRequestObserverProxy.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsIResumableChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISSLTokensCache.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISecCheckWrapChannel.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISecureBrowserUI.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISensitiveInfoHiddenURI.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/netwerk/base/nsISerializationHelper.idl C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/
+ 8:29.76 config/makefiles/xpidl/xptdata.stub
+ 8:38.96 toolkit/locales/default.locale.stub
+10:30.01 Packaging ipp-activator@mozilla.com.xpi...
+10:31.11 Packaging webcompat@mozilla.org.xpi...
+10:36.89 Packaging newtab@mozilla.org.xpi...
+10:42.10 W 6 compiler warnings present.
+10:42.17 W Overall system resources - Wall time: 640s; CPU: 80%; Read bytes: 3225445376; Write bytes: 2852315648; Read time: 42; Write time: 11
+10:42.17 W (suppressed 6 warnings in third-party code)
+10:42.17 To view a profile of the build, run |mach resource-usage|.
+10:42.17 Your build was successful!
+10:42.17 To take your build for a test drive, run: |mach run|
+10:42.17 For more information on what to do now, see https://firefox-source-docs.mozilla.org/setup/contributing_code.html

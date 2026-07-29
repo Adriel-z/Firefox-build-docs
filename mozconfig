@@ -1,0 +1,43 @@
+# Firefox 154.0b3 build configuration for Desktop (Windows x64)
+ac_add_options --enable-application=browser
+
+# Build object directory
+mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/obj-firefox
+
+# Release optimization
+ac_add_options --enable-optimize
+ac_add_options --enable-release
+ac_add_options --disable-debug
+
+# Use clang-cl (default for Windows, matches MSVC CRT)
+ac_add_options --with-toolchain-prefix=clang-cl
+
+# Enable crash reporting (disabled to speed up build)
+ac_add_options --disable-crashreporter
+
+# Disable unnecessary features for faster compile
+ac_add_options --disable-updater
+ac_add_options --disable-parental-controls
+
+# Use system libraries where possible
+ac_add_options --disable-webrtc
+
+# Disable wasm sandboxed libraries (avoids WASI SDK requirement)
+ac_add_options --without-wasm-sandboxed-libraries
+
+# Build only what's needed for desktop
+ac_add_options --disable-tests
+
+# Export CFLAGS to suppress incompatible pointer type errors
+# (NSPR uses PRInt32* where Windows APIs expect LPDWORD on x64)
+export CFLAGS="-Wno-incompatible-pointer-types"
+export CXXFLAGS="-Wno-incompatible-pointer-types"
+
+# Windows App SDK stub directory (required for configure)
+export MOZ_WINDOWS_APP_SDK_DIR="c:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\winappsdk_stub"
+
+# Windows RS crate (required for configure)
+export MOZ_WINDOWS_RS_DIR="c:\Users\[USER]\CodeBuddy\20260724142515\windows-rs\windows-0.62.2"
+
+# 7-Zip (required for installer repackage)
+export PATH="${PATH}:/c/Users/[USER]/CodeBuddy/20260724142515/build-docs/bin"

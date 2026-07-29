@@ -1,0 +1,14 @@
+ 0:00.90 'C:\Users\[USER]\.mozbuild\srcdirs\firefox-source-e2fd64673c6b\_virtualenvs\build\Scripts\python.exe' 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox\config.status'
+Reticulating splines...
+Finished reading 1888 moz.build files in 4.28s
+Read 57 gyp files in parallel contributing 0.00s to total wall time
+Processed into 12220 build config descriptors in 3.63s
+RecursiveMake backend executed in 5.33s
+  3773 total backend files; 0 created; 0 updated; 3773 unchanged; 0 deleted; 17 -> 1441 Makefile
+FasterMake backend executed in 0.50s
+  76 total backend files; 0 created; 0 updated; 76 unchanged; 0 deleted
+VisualStudio backend executed in 1.95s
+Generated Visual Studio solution at C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox\msvc\mozilla.sln
+Clangd backend executed in 2.33s
+  842 total backend files; 0 created; 1 updated; 841 unchanged; 0 deleted
+Total wall time: 18.72s; CPU time: 18.12s; Efficiency: 97%; Untracked: 0.70s

@@ -1,0 +1,33 @@
+Creating the 'common' site at C:\Users\[USER]\.mozbuild\srcdirs\firefox-source-e2fd64673c6b\_virtualenvs\common
+ 0:01.23 Parallelism determined by memory: using 8 jobs for 8 cores based on 15.9 GiB RAM and estimated job size of 1.0 GiB
+ 0:01.23 C:/mozilla-build/bin/mozmake.exe -C . -j8 -s -w package
+ 0:01.82 mozmake: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox'
+ 0:01.86 mozmake[1]: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:02.01 mozmake[2]: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:02.04 mozmake[3]: Entering directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:02.07 BUILDSTATUS@browser/installer START_file_generate multilocale.txt
+ 0:02.08 BUILDSTATUS@browser/installer START_locale_manifest --output locale-manifest.in --base-path @RESPATH@ --locales  en-US --locale-entries @RESPATH@/browser/chrome/ @RESPATH@/chrome/
+ 0:02.09 BUILDSTATUS@browser/installer START_make_sourcestamp_file --output ../../dist//firefox-154.0.en-US.win64.txt --buildid-header ../../buildid.h
+ 0:02.27 BUILDSTATUS@browser/installer END_locale_manifest --output locale-manifest.in --base-path @RESPATH@ --locales  en-US --locale-entries @RESPATH@/browser/chrome/ @RESPATH@/chrome/
+ 0:02.60 BUILDSTATUS@browser/installer END_make_sourcestamp_file --output ../../dist//firefox-154.0.en-US.win64.txt --buildid-header ../../buildid.h
+ 0:02.61 BUILDSTATUS@browser/installer END_file_generate multilocale.txt
+ 0:03.12 error: $SRCDIR/browser/installer/package-manifest.in:58: Missing file(s): bin/uninstall/helper.exe
+ 0:04.87 Traceback (most recent call last):
+ 0:04.87   File "C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\toolkit\mozapps\installer\packager.py", line 298, in <module>
+ 0:04.87     main()
+ 0:04.87   File "C:\Users\[USER]\CodeBuddy\20260724142515\firefox-source\toolkit\mozapps\installer\packager.py", line 227, in main
+ 0:04.87     with errors.accumulate():
+ 0:04.87          ^^^^^^^^^^^^^^^^^^^
+ 0:04.87   File "C:\mozilla-build\python3\Lib\contextlib.py", line 144, in __exit__
+ 0:04.89     next(self.gen)
+ 0:04.89   File "c:\users\[USER]\codebuddy\20260724142515\firefox-source\python\mozbuild\mozpack\errors.py", line 143, in accumulate
+ 0:04.90     raise AccumulatedErrors()
+ 0:04.90 mozpack.errors.AccumulatedErrors
+ 0:04.95 mozmake[3]: *** [C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/toolkit/mozapps/installer/packager.mk:25: stage-package] Error 1
+ 0:04.95 mozmake[3]: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:04.96 mozmake[2]: *** [C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/toolkit/mozapps/installer/packager.mk:138: make-package] Error 2
+ 0:04.96 mozmake[2]: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:04.96 mozmake[1]: *** [C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/config/rules.mk:357: default] Error 2
+ 0:04.96 mozmake[1]: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox/browser/installer'
+ 0:04.96 mozmake: *** [C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/browser/build.mk:6: package] Error 2
+ 0:04.96 mozmake: Leaving directory 'C:/Users/[USER]/CodeBuddy/20260724142515/firefox-source/obj-firefox'
